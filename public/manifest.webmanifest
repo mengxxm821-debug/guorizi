@@ -1,0 +1,18 @@
+{
+  "name": "过日子 · 全网精明比价",
+  "short_name": "过日子",
+  "description": "商品、机票、酒店、外卖全网比价、智能算价与降价提醒",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F7FA",
+  "theme_color": "#FF4D2D",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "price-pulse",
+  "private": true,
+  "version": "1.0.0",
+  "description": "过日子 — 商品、机票、酒店、外卖全网比价与联盟 API 代理平台",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "server": "node server/index.mjs",
+    "build": "tsc -b && vite build",
+    "ios:sync": "npm run build && npx cap sync ios",
+    "android:sync": "npm run build && npx cap sync android",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/ios": "^9.0.0",
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.0.0",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.6",
+    "vitest": "^2.1.8"
+  }
+}

@@ -1,0 +1,20 @@
+# 依赖与构建产物
+node_modules/
+dist/
+*.local
+
+# 环境变量与密钥（严禁提交到仓库）
+.env
+.env.*.local
+
+# 后端本地测试数据
+server/data/store.json
+
+# Android / iOS 本地编译缓存
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+ios/App/build/
+ios/DerivedData/
+.DS_Store
